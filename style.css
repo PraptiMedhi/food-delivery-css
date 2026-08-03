@@ -174,7 +174,7 @@ margin: 1px 14px;
 }
 #home::before{
     content: "";
-    background:url(/bg2.jpg) no-repeat center top/cover;
+    background:url(bg2.jpg) no-repeat center top/cover;
     position:absolute;
     height: 572px;
      top:0px;
